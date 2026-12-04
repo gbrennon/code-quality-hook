@@ -12,12 +12,15 @@
 - **settings**: Move config namespace to Bene
 - **installer**: Add isolated development install
 - **package**: Expose Pi and OMP manifests
+- Publish bene hook under scoped package
+- **quality**: Use direct lizard and semgrep checks
 
 ### Bug Fixes
 
 - **install**: Bundle a single host extension
 - **dev**: Tolerate existing hook path configuration
 - **package**: Use planned Bene package name
+- **ci**: Create releases without runner gh
 
 ### Refactor
 
@@ -52,6 +55,7 @@
 - Document quality tool prerequisites
 - Split usage and release guides
 - Add initial changelog
+- **changelog**: Complete v0.1.0
 
 ### Testing
 
@@ -90,3 +94,4 @@
 - **ci**: Use local runner for npm publishing
 - **ci**: Use local runner for release validation
 - **ci**: Use local runner for changelog updates
+- **changelog**: Update generated changelog
